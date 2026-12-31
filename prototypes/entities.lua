@@ -22,7 +22,8 @@ data:extend({
 		energy_source  = {type = "void"}, -- TODO: recheck
 		collision_mask = {layers={}},
 		effectivity = 0.7,
-		braking_power = "450kW",
+    	braking_force = 5,
+		friction_force = 0.0015,
 		burner = {
 			effectivity = 0.80,
 			fuel_inventory_size = 2,
@@ -78,9 +79,9 @@ data:extend({
 		breaking_speed = 0.01,
 		open_sound = {filename = "__base__/sound/car-door-open.ogg", volume = 0.7},
 		close_sound = {filename = "__base__/sound/car-door-close.ogg", volume = 0.7},
-		rotation_speed = 0.007,
+		rotation_speed = 0.002,
 		tank_driving = true,
-		weight = 750,
+		weight = 10000,
 		inventory_size = 10
 	}, {
 		type = "car",
@@ -105,7 +106,8 @@ data:extend({
 		energy_source  = {type = "void"}, -- TODO: recheck
 		collision_mask = {layers={}},
 		effectivity = 0.7,
-		braking_power = "450kW",
+    	braking_force = 5,
+		friction_force = 0.0015,
 		burner = {
 			effectivity = 0.80,
 			fuel_inventory_size = 2,
@@ -161,9 +163,9 @@ data:extend({
 		breaking_speed = 0.1,
 		open_sound = {filename = "__base__/sound/car-door-open.ogg", volume = 0.7},
 		close_sound = {filename = "__base__/sound/car-door-close.ogg", volume = 0.7},
-		rotation_speed = 0.007,
+		rotation_speed = 0.002,
 		tank_driving = true,
-		weight = 750,
+		weight = 10000,
 		inventory_size = 5
 	}
 })

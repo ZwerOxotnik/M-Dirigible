@@ -1,4 +1,11 @@
 ---------------------------------------------------------------------------------------------------
+Version: 0.2.1
+Date: 2026-12-31
+  Changes:
+    - Dirigibles move more like dirigibles (please, share your thoughts about it on the mod portal, I'll raise speed again etc. if most of you don't like it. I guess we need a poll to be more sure about it)
+  Bugfixes:
+    - Updated to stable factorio API, which won't cause crash again. (I'm confused how those new Factorio API are supposed to work for movement)
+---------------------------------------------------------------------------------------------------
 Version: 0.2.0
 Date: 2026-02-07
   Changes:
